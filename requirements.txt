@@ -1,0 +1,7 @@
+pandas>=2.2
+pyarrow>=15
+duckdb>=1.0
+jdatetime>=5.0
+matplotlib>=3.8
+seaborn>=0.13
+pytest>=8.0
