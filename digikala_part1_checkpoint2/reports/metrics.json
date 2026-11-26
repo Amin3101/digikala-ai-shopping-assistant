@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-25",
+  "data": {
+    "raw_products": 1283496,
+    "canonical_products": 948352,
+    "raw_comments": 6156289,
+    "canonical_comments": 6153060,
+    "canonical_comment_aspects": 751216,
+    "fts_products": 948352,
+    "fts_comments": 6153060,
+    "quick_check": "ok"
+  },
+  "assistant": {
+    "n_test": 12,
+    "split": "stratified 80/20 by intent, seed 42",
+    "intent_macro_f1": 1.0,
+    "search_recall_at_5": 1.0,
+    "search_mrr": 1.0,
+    "qa_product_resolution_exact": 1.0,
+    "slot_exact_match": 1.0,
+    "grounded_answer_positive_f1": 1.0,
+    "llm_used": false,
+    "limitation": "Small template-derived functional benchmark; not an independent human evaluation."
+  },
+  "recommendation": {
+    "macro_f1": 0.6585829868938969,
+    "n_sample": 199997,
+    "n_train": 161162,
+    "n_test": 38835,
+    "split": "80/20 grouped by product_id, seed 42",
+    "model": "text-only char_wb TF-IDF + balanced LinearSVC",
+    "limitation": "Dataset labels and deterministic sample; baseline is not calibrated or production-ready."
+  },
+  "tests": {
+    "total": 70,
+    "passed": 70,
+    "failed": 0,
+    "command": "python3 -m unittest discover -s tests -v"
+  },
+  "dashboard": {
+    "mode": "deterministic",
+    "browser_verified": true,
+    "views": ["overview", "search", "qa", "compare", "analytics"],
+    "edge_cases": ["unknown_search", "irrelevant_qa_abstention", "duplicate_compare_ids"],
+    "console_errors": 0,
+    "llm_calls": 0
+  },
+  "llm_api": {
+    "live_tested": true,
+    "model": "openai/gpt-4o-mini",
+    "transport": "verified TLS via macOS truststore",
+    "smoke_call_passed": true,
+    "grounded_qa_passed": true,
+    "paid_calls": 3,
+    "cached_calls": 1,
+    "total_tokens": 1476,
+    "cost_usd": 0.0005508,
+    "reserved_calls": 0,
+    "hard_budget_usd": 2.0,
+    "stop_threshold_usd": 1.8,
+    "free_provider_researched": "OpenRouter liquid/lfm-3-1.7b:free; not live-tested without a key",
+    "mocked_tests": "cache, reservation, release, record, unknown tariff, citation rejection",
+    "scope_limitation": "One smoke call and one grounded product QA validate the integration path, not broad conversational quality."
+  }
+}

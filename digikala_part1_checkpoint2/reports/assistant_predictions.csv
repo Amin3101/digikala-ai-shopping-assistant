@@ -1,0 +1,13 @@
+case_id,gold_intent,pred_intent,gold_slots,pred_slots,slot_exact,slot_f1,abstain,acceptable,gold_answerable,detail
+analytics_0,analytics,analytics,"[""travel""]","[""travel""]",True,1.0,False,True,True,"{""stats_valid"": true, ""evidence_valid"": true, ""n_products"": 23777, ""n_comments"": 162497}"
+analytics_8,analytics,analytics,"[""book & stationary & art""]","[""book & stationary & art""]",True,1.0,False,True,True,"{""stats_valid"": true, ""evidence_valid"": true, ""n_products"": 274326, ""n_comments"": 1512376}"
+compare_6,compare,compare,"[""5632297"", ""3772634""]","[""5632297"", ""3772634""]",True,1.0,False,True,True,"{""grounded"": true, ""verdict"": ""5632297""}"
+compare_9,compare,compare,"[""4396531"", ""5491775""]","[""4396531"", ""5491775""]",True,1.0,False,True,True,"{""grounded"": true, ""verdict"": ""4396531""}"
+qa_1782059,qa,qa,"[""1782059""]","[""1782059""]",True,1.0,False,True,True,"{""resolved_product_id"": ""1782059"", ""retrieval"": ""product_comments"", ""evidence_valid"": true, ""polarity_ok"": true, ""answer_valid"": true, ""n_evidence"": 5}"
+qa_2661023,qa,qa,"[""2661023""]","[""2661023""]",True,1.0,False,True,True,"{""resolved_product_id"": ""2661023"", ""retrieval"": ""product_comments"", ""evidence_valid"": true, ""polarity_ok"": true, ""answer_valid"": true, ""n_evidence"": 1}"
+qa_4405632,qa,qa,"[""4405632""]","[""4405632""]",True,1.0,False,True,True,"{""resolved_product_id"": ""4405632"", ""retrieval"": ""product_comments"", ""evidence_valid"": true, ""polarity_ok"": true, ""answer_valid"": true, ""n_evidence"": 5}"
+qa_6901270,qa,qa,"[""6901270""]","[""6901270""]",True,1.0,False,True,True,"{""resolved_product_id"": ""6901270"", ""retrieval"": ""product_comments"", ""evidence_valid"": true, ""polarity_ok"": true, ""answer_valid"": true, ""n_evidence"": 5}"
+search_2971579,search,search,"[""2971579""]","[""2971579""]",True,1.0,False,False,True,"{""rank"": 1, ""fts_error"": null}"
+search_3367017,search,search,"[""3367017""]","[""3367017""]",True,1.0,False,False,True,"{""rank"": 1, ""fts_error"": null}"
+search_7606609,search,search,"[""7606609""]","[""7606609""]",True,1.0,False,False,True,"{""rank"": 1, ""fts_error"": null}"
+search_9909588,search,search,"[""9909588""]","[""9909588""]",True,1.0,False,False,True,"{""rank"": 1, ""fts_error"": null}"

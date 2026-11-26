@@ -1,0 +1,12 @@
+{
+ "comments_total": 6156289,
+ "orphan_comment_rows": 0,
+ "orphan_distinct_product_ids": 0,
+ "distinct_products_with_comments": 331599,
+ "distinct_product_ids": 948352,
+ "distinct_products_without_comments": 616753,
+ "join_inflation_if_raw_products_used": 2949587,
+ "comments_referencing_duplicated_product_ids": 2063573,
+ "seconds": 4.8,
+ "source": "readonly join of the comments store (same SHA-256 as reference) which already contains both tables"
+}

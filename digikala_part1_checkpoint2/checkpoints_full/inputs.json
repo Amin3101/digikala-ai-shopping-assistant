@@ -1,0 +1,19 @@
+{
+ "comments": {
+  "file": "digikala-comments.csv",
+  "bytes": 1278526959,
+  "sha256": "c7a8aa3020334fde8ec24944576a03fe5785e6fe12cd01042f5836632ddf8297",
+  "matches_reference": true,
+  "rows_loaded": 6156289,
+  "rows_parse_error": 0
+ },
+ "products": {
+  "file": "digikala-products.csv",
+  "bytes": 258733765,
+  "sha256": "0f646e1b0ba5a07510a168d98ae397ae25a947b1423ccdaefc029170b7831acd",
+  "matches_reference": true,
+  "rows_loaded": 1283496,
+  "rows_parse_error": 0
+ },
+ "note": "SHA-256 values are the reference digests in src/data_pipeline.py. Both files matched. The SQLite stores are local and are not part of the git tree."
+}

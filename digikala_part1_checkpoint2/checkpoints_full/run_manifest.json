@@ -1,0 +1,16 @@
+{
+ "pipeline_version": "1.1.0",
+ "digest_version": 2,
+ "rules_version": "1",
+ "mode": "full",
+ "limit": null,
+ "started_utc": "2026-11-20T10:56:08+00:00",
+ "stages": {
+  "ingest_comments": "ingested",
+  "ingest_products": "skipped: no input path",
+  "profile_comments": "computed",
+  "relations": "computed"
+ },
+ "finished_utc": "2026-11-20T11:03:13+00:00",
+ "peak_rss_mb": 661.3
+}

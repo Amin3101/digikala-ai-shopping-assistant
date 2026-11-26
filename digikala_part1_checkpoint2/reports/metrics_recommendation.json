@@ -1,0 +1,65 @@
+{
+  "labels": [
+    "recommended",
+    "not_recommended",
+    "no_idea"
+  ],
+  "precision": [
+    0.9346462578401742,
+    0.5991983967935872,
+    0.40560052504922334
+  ],
+  "recall": [
+    0.9140605136028477,
+    0.6627612412919569,
+    0.4400664609541894
+  ],
+  "f1": [
+    0.9242387723949546,
+    0.6293790407457526,
+    0.42213114754098363
+  ],
+  "support": [
+    31464,
+    3158,
+    4213
+  ],
+  "macro_f1": 0.6585829868938969,
+  "confusion_matrix": [
+    [
+      28760,
+      641,
+      2063
+    ],
+    [
+      411,
+      2093,
+      654
+    ],
+    [
+      1600,
+      759,
+      1854
+    ]
+  ],
+  "n_sample": 199997,
+  "n_train": 161162,
+  "n_test": 38835,
+  "n_train_products": 14514,
+  "n_test_products": 3629,
+  "seed": 42,
+  "model": "Persian text TF-IDF char_wb(3,5) + balanced LinearSVC",
+  "n_features": 95546,
+  "sampling": "deterministic modular rowid sample; canonical comments only",
+  "split": "80/20 GroupShuffleSplit by product_id; no product appears in both partitions",
+  "leakage_controls": [
+    "No product aggregates, prices, ratings, or comment counts are features.",
+    "All comments from a product stay in the same partition.",
+    "Only the target comment text and its stored title/advantages/disadvantages are used."
+  ],
+  "limitations": [
+    "A 200k deterministic sample is used for tractable local evaluation; the assistant database still processes all canonical comments.",
+    "Labels are the dataset recommendation_status, not independent human annotations.",
+    "The score is a text baseline, not a calibrated probability or a production-quality estimator."
+  ]
+}

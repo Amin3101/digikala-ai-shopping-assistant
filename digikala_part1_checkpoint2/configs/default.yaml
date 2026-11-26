@@ -1,0 +1,5 @@
+db: ./work/smoke.sqlite
+min_comments_for_ranking: 5
+max_tool_steps: 5
+seed: 0
+temperature: 0
