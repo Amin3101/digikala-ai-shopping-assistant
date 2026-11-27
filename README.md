@@ -1,3 +1,4 @@
+# ===== MAIN VERSION =====
 # Digikala AI Shopping Assistant — Part 1
 ## Data understanding, preprocessing, quality audits and EDA
 
@@ -379,3 +380,5 @@ The merged notebook incorporates the submitted work from Hirad, Nima, Arshia and
 
 No license was specified in the source project. Add one only if the team intends to publish the repository publicly.
 >>>>>>> origin/nima
+
+# ===== INCOMING VERSION =====
