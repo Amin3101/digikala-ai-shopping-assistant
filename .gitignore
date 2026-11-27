@@ -1,0 +1,26 @@
+# Raw data and generated outputs
+/data/
+/processed_full/
+/processed_smoke/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets / local configuration
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
