@@ -1,0 +1,43 @@
+{
+  "tested_at": "2026-11-25",
+  "transport": "verified TLS via macOS truststore",
+  "model": "openai/gpt-4o-mini",
+  "smoke_call_passed": true,
+  "grounded_qa": {
+    "product_id": "10083379",
+    "abstain": false,
+    "llm_used": true,
+    "llm_error": null,
+    "retrieval": "product_comments",
+    "evidence_ids": [
+      640671,
+      135477,
+      135469,
+      135473,
+      640672
+    ],
+    "verification": {
+      "evidence": true,
+      "stats": true,
+      "answer": true
+    },
+    "answer": "کیف لوازم آرایش زنانه مدل N36 ایرادهایی از جمله کیفیت معمولی، قیمت بالا، نازکی نایلون، کوچک بودن نسبت به انتظار و حجم کم دارد. [640671] [135477] [135469] [135473] [640672]"
+  },
+  "usage": {
+    "model": "openai/gpt-4o-mini",
+    "paid_calls": 3,
+    "cached_calls": 1,
+    "prompt_tokens": 744,
+    "completion_tokens": 732,
+    "total_tokens": 1476,
+    "reserved_calls": 0,
+    "reserved_tokens": 0,
+    "cost_usd": 0.0005508000000000002,
+    "reserved_cost_usd": 0.0,
+    "remaining_budget_usd": 1.9994492,
+    "within_budget": true,
+    "stopped": false,
+    "stop_reason": null
+  },
+  "credential_exposure": false
+}

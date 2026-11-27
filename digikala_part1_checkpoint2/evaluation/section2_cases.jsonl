@@ -1,0 +1,60 @@
+{"id": "search_6793661", "intent": "search", "query": "شلوار جین زنانه مدل 901 رنگ ذغالی", "gold_product_id": "6793661", "gold_category": "clothe"}
+{"id": "search_3367017", "intent": "search", "query": "ابزار چندکاره سفری ریمی مدل RI5707", "gold_product_id": "3367017", "gold_category": "travel"}
+{"id": "search_5635666", "intent": "search", "query": "کتاب بهتر زندگی کردن اثر جوئل اوستین", "gold_product_id": "5635666", "gold_category": "book & stationary & art"}
+{"id": "search_4316452", "intent": "search", "query": "جاکلیدی مدل قلب مجموعه 2 عددی", "gold_product_id": "4316452", "gold_category": "clothe"}
+{"id": "search_2760741", "intent": "search", "query": "خمیر ژل بازی فانی توی مدل KA1500", "gold_product_id": "2760741", "gold_category": "toys and kids"}
+{"id": "search_7606609", "intent": "search", "query": "چسب دو طرفه مدل هولدر سکه ای بسته 10 عددی", "gold_product_id": "7606609", "gold_category": "book & stationary & art"}
+{"id": "search_3423518", "intent": "search", "query": "دفتر 70 برگ سم طرح استوایی مدل To Do List", "gold_product_id": "3423518", "gold_category": "book & stationary & art"}
+{"id": "search_10209756", "intent": "search", "query": "بسته لوازم تحریر طرح پسر فضانورد کد PS4 مجموعه 4 عددی", "gold_product_id": "10209756", "gold_category": "book & stationary & art"}
+{"id": "search_7712546", "intent": "search", "query": "جاکلیدی چوبی مدل 20", "gold_product_id": "7712546", "gold_category": "book & stationary & art"}
+{"id": "search_7987063", "intent": "search", "query": "اسانس شمع فیلو مدل رایحه توت فرنگی حجم 10 میلی لیتر", "gold_product_id": "7987063", "gold_category": "book & stationary & art"}
+{"id": "search_7302233", "intent": "search", "query": "رول ضد تعریق شون مدل fresh bambo حجم 50 میلی لیتر", "gold_product_id": "7302233", "gold_category": "beauty"}
+{"id": "search_2407426", "intent": "search", "query": "تیشرت آستین بلند پسرانه کد F25", "gold_product_id": "2407426", "gold_category": "clothe"}
+{"id": "search_6637128", "intent": "search", "query": "قلاب ماهیگیری موستاد مدل فنردار سایز 1 بسته 5 عددی", "gold_product_id": "6637128", "gold_category": "travel"}
+{"id": "search_8832572", "intent": "search", "query": "ادوپرفیوم زنانه رودیر مدل light blue حجم 30 میلی لیتر", "gold_product_id": "8832572", "gold_category": "beauty"}
+{"id": "search_3847130", "intent": "search", "query": "اکسیدان وال وار مدل 001 شش درصدی حجم 750 میلی لیتر", "gold_product_id": "3847130", "gold_category": "beauty"}
+{"id": "search_9909588", "intent": "search", "query": "کیف پول خانه چرم آنا مدل 33120", "gold_product_id": "9909588", "gold_category": "clothe"}
+{"id": "search_7722275", "intent": "search", "query": "کتاب دو کلمه ای که امروز زندگیتان را تغییر می دهد اثر جول اوستین", "gold_product_id": "7722275", "gold_category": "book & stationary & art"}
+{"id": "search_2971579", "intent": "search", "query": "ادو پرفیوم زنانه مانتره مدل challenge حجم 50 میلی لیتر", "gold_product_id": "2971579", "gold_category": "beauty"}
+{"id": "search_3471331", "intent": "search", "query": "لباس خواب زنانه مدل ارغوان کد 360", "gold_product_id": "3471331", "gold_category": "clothe"}
+{"id": "search_231751", "intent": "search", "query": "کتاب قصه هایی برای پسران اثر درک هال و دیگران", "gold_product_id": "231751", "gold_category": "book & stationary & art"}
+{"id": "qa_1459810", "intent": "qa", "query": "مداد ابرو گلدن رز مدل Dream شماره 308 چه ایرادهایی دارد؟", "gold_product_id": "1459810", "gold_evidence_type": "negative"}
+{"id": "qa_1455154", "intent": "qa", "query": "ساک سفری مدل P200 چه ایرادهایی دارد؟", "gold_product_id": "1455154", "gold_evidence_type": "negative"}
+{"id": "qa_7168550", "intent": "qa", "query": "خودکار سلنا مدل Excellent کد fr بسته 16 عددی به همراه پوشه دکمه دار چه ایرادهایی دارد؟", "gold_product_id": "7168550", "gold_evidence_type": "negative"}
+{"id": "qa_216650", "intent": "qa", "query": "ادو پرفیوم زنانه لالیک مدل Rеve d'Infini حجم 100 میلی لیتر چه ایرادهایی دارد؟", "gold_product_id": "216650", "gold_evidence_type": "negative"}
+{"id": "qa_7639827", "intent": "qa", "query": "شامپو مو ماسینکس مدل آرگان حجم 250 میلی لیتر چه ایرادهایی دارد؟", "gold_product_id": "7639827", "gold_evidence_type": "negative"}
+{"id": "qa_2661023", "intent": "qa", "query": "کاور کوسن کودک طرح جنگل مدل co456 چه ایرادهایی دارد؟", "gold_product_id": "2661023", "gold_evidence_type": "negative"}
+{"id": "qa_2635622", "intent": "qa", "query": "روغن زالو گیاه قانون مدل 301 حجم 30 میلی لیتر چه ایرادهایی دارد؟", "gold_product_id": "2635622", "gold_evidence_type": "negative"}
+{"id": "qa_4189402", "intent": "qa", "query": "برچسب طرح دختر کفشدوزکی کد ST Y چه ایرادهایی دارد؟", "gold_product_id": "4189402", "gold_evidence_type": "negative"}
+{"id": "qa_6901270", "intent": "qa", "query": "انگشتر مردانه طرح اسکلت مدل بلک لایت چه ایرادهایی دارد؟", "gold_product_id": "6901270", "gold_evidence_type": "negative"}
+{"id": "qa_1825312", "intent": "qa", "query": "سوتین زنانه مدل Nice چه ایرادهایی دارد؟", "gold_product_id": "1825312", "gold_evidence_type": "negative"}
+{"id": "qa_2607872", "intent": "qa", "query": "شورت پسرانه کد 421 مجموعه 3 عددی چه ایرادهایی دارد؟", "gold_product_id": "2607872", "gold_evidence_type": "negative"}
+{"id": "qa_4346400", "intent": "qa", "query": "روان نویس طرح یونیکورن کد 9911 چه ایرادهایی دارد؟", "gold_product_id": "4346400", "gold_evidence_type": "negative"}
+{"id": "qa_5006755", "intent": "qa", "query": "صندل زنانه پاما کد G1540 چه ایرادهایی دارد؟", "gold_product_id": "5006755", "gold_evidence_type": "negative"}
+{"id": "qa_10517891", "intent": "qa", "query": "شامپو مو لروکس مدل Olive وزن 550 گرم چه ایرادهایی دارد؟", "gold_product_id": "10517891", "gold_evidence_type": "negative"}
+{"id": "qa_6995101", "intent": "qa", "query": "انگشتر مدل زنجیر دار اسپینر  چه ایرادهایی دارد؟", "gold_product_id": "6995101", "gold_evidence_type": "negative"}
+{"id": "qa_9826466", "intent": "qa", "query": "ساعت مچی دیجیتال بچگانه مدل ضداب سیلیکونی طرح خرسی تدی چه ایرادهایی دارد؟", "gold_product_id": "9826466", "gold_evidence_type": "negative"}
+{"id": "qa_1782059", "intent": "qa", "query": "ساعت مچی عقربه ای مردانه اسکمی مدل 1370M چه ایرادهایی دارد؟", "gold_product_id": "1782059", "gold_evidence_type": "negative"}
+{"id": "qa_4405632", "intent": "qa", "query": "تونیک تقویت کننده مو هربکس مدل 01 حجم 70 میلی لیتر چه ایرادهایی دارد؟", "gold_product_id": "4405632", "gold_evidence_type": "negative"}
+{"id": "qa_8830422", "intent": "qa", "query": "ساعت مچی دیجیتال بچگانه مدل لمسی ضد آب طرح قورباغه چه ایرادهایی دارد؟", "gold_product_id": "8830422", "gold_evidence_type": "negative"}
+{"id": "qa_6389436", "intent": "qa", "query": "دفتر مشق 100 برگ الیپون کد 2391271 چه ایرادهایی دارد؟", "gold_product_id": "6389436", "gold_evidence_type": "negative"}
+{"id": "compare_0", "intent": "compare", "query": "مقایسه کاور نظم دهنده کد t5 مجموعه 5 عددی و کارابین مدل 8", "gold_product_ids": ["3701846", "5918990"], "gold_category": "travel"}
+{"id": "compare_1", "intent": "compare", "query": "مقایسه کتاب فرانکلین یک حیوان خانگی می خواهد اثر پالت بورژوا و قلم شوی سوداکو مدل Brush Cleaner حجم 125 میلی لیتر", "gold_product_ids": ["143507", "7512885"], "gold_category": "book & stationary & art"}
+{"id": "compare_2", "intent": "compare", "query": "مقایسه  روان نویس فونیکس مدل Prime و بازی NEED FOR SPEED MOST WANTED A CRITERION GAME مخصوص PC", "gold_product_ids": ["2524526", "3621451"], "gold_category": "book & stationary & art"}
+{"id": "compare_3", "intent": "compare", "query": "مقایسه سرپیک شعله افکن مدل master torch 516c و کارابین سفری مدل 8", "gold_product_ids": ["10422885", "788787"], "gold_category": "travel"}
+{"id": "compare_4", "intent": "compare", "query": "مقایسه دانه چیا شمیم اشک گل - 500 گرم و ماشین اصلاح موی سر و صورت و بدن وی جی ار مدل V-056", "gold_product_ids": ["10603018", "3317032"], "gold_category": "rural goods"}
+{"id": "compare_5", "intent": "compare", "query": "مقایسه کابل شارژ گودزیلا مدل GO-Mi4 مناسب برای مچ بند هوشمند شیائومی Mi band 4 و دستبند زنانه مدل ریسه سنتی", "gold_product_ids": ["3587343", "5626270"], "gold_category": "clothe"}
+{"id": "compare_6", "intent": "compare", "query": "مقایسه بند آویز شلوار مردانه مدل سه ردیف و هودی مردانه نارنجی فانتازیو مدل رگلان کد 413", "gold_product_ids": ["5632297", "3772634"], "gold_category": "clothe"}
+{"id": "compare_7", "intent": "compare", "query": "مقایسه جوراب ورزشی مردانه کد W و ست تی شرت آستین کوتاه و شلوارک ورزشی پسرانه مدل رونالدو طرح تیم ملی پرتغال امضادار 2023 کد AWAY", "gold_product_ids": ["1888673", "10537875"], "gold_category": "clothe"}
+{"id": "compare_8", "intent": "compare", "query": "مقایسه سیم بکسل ماهیگیری مدل 1061 بسته 15 عددی و چراغ قوه آویز چادر مدل 2XAAA", "gold_product_ids": ["4789945", "782127"], "gold_category": "travel"}
+{"id": "compare_9", "intent": "compare", "query": "مقایسه کتاب هنوز آینده را ندیدم اثر ریچل هالیس انتشارات نیک فرجام و کتاب سفر به خويشتن اثر اكهارت تله نشر ترنگ", "gold_product_ids": ["4396531", "5491775"], "gold_category": "book & stationary & art"}
+{"id": "analytics_0", "intent": "analytics", "query": "پرتکرارترین شکایت travel", "gold_category": "travel"}
+{"id": "analytics_1", "intent": "analytics", "query": "پرتکرارترین شکایت travel", "gold_category": "travel"}
+{"id": "analytics_2", "intent": "analytics", "query": "پرتکرارترین شکایت toys and kids", "gold_category": "toys and kids"}
+{"id": "analytics_3", "intent": "analytics", "query": "پرتکرارترین شکایت book & stationary & art", "gold_category": "book & stationary & art"}
+{"id": "analytics_4", "intent": "analytics", "query": "پرتکرارترین شکایت toys and kids", "gold_category": "toys and kids"}
+{"id": "analytics_5", "intent": "analytics", "query": "پرتکرارترین شکایت beauty", "gold_category": "beauty"}
+{"id": "analytics_6", "intent": "analytics", "query": "پرتکرارترین شکایت book & stationary & art", "gold_category": "book & stationary & art"}
+{"id": "analytics_7", "intent": "analytics", "query": "پرتکرارترین شکایت book & stationary & art", "gold_category": "book & stationary & art"}
+{"id": "analytics_8", "intent": "analytics", "query": "پرتکرارترین شکایت book & stationary & art", "gold_category": "book & stationary & art"}
+{"id": "analytics_9", "intent": "analytics", "query": "پرتکرارترین شکایت clothe", "gold_category": "clothe"}

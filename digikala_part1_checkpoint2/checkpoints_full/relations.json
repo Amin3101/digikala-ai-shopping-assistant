@@ -1,0 +1,68 @@
+{
+ "have_products": false,
+ "have_comments": true,
+ "comments": {
+  "rows": 6156289,
+  "distinct_id": 6153060,
+  "duplicate_id_groups": 3226,
+  "extra_occurrences_after_first": 3229,
+  "groups_exact_identical_verified": 1318,
+  "groups_hash_equal_but_payload_differs": 0,
+  "groups_with_conflicting_content": 1908,
+  "max_group_size": 3,
+  "conflicting_groups_differing_columns": {
+   "title": 85,
+   "body": 241,
+   "created_at": 0,
+   "rate": 79,
+   "recommendation_status": 101,
+   "is_buyer": 22,
+   "product_id": 0,
+   "advantages": 41,
+   "disadvantages": 6,
+   "likes": 1217,
+   "dislikes": 294,
+   "seller_title": 154,
+   "seller_code": 147,
+   "true_to_size_rate": 4
+  },
+  "product_id_distinct": 331599
+ },
+ "orphans": null,
+ "orphans_note": "needs BOTH tables in the store; not computed",
+ "comments_per_product": {
+  "products_with_comments": 331599,
+  "quantiles": {
+   "0": 1.0,
+   "0.001": 1.0,
+   "0.01": 1.0,
+   "0.05": 1.0,
+   "0.25": 1.0,
+   "0.5": 4.0,
+   "0.75": 13.0,
+   "0.95": 110.0,
+   "0.99": 200.0,
+   "0.999": 204.0,
+   "1": 400.0
+  },
+  "mean": 18.565463104532885,
+  "max": 400,
+  "share_in_top_1pct_products": 0.10846225705128527,
+  "share_in_top_10pct_products": 0.6711960728289397,
+  "products_with_1_comment": 91944,
+  "products_with_ge_10": 98074,
+  "products_with_ge_100": 18047
+ },
+ "text_duplicates_raw": {
+  "rows_with_no_text_at_all_strict_nan": 17,
+  "duplicate_text_groups": 169045,
+  "rows_in_duplicate_groups": 1583192,
+  "groups_with_differing_raw_status": 58256,
+  "groups_with_conflicting_official_labels": 23088,
+  "extra_rows_beyond_first": 1414147,
+  "max_group_size": 88941,
+  "groups_hash_equal_but_text_differs": 0,
+  "note": "candidate = equal 128-bit hash of the 4 raw text fields; verified against real columns (groups_hash_equal_but_text_differs must be 0 to call them exact); near-duplicates not measured"
+ },
+ "seconds": 111.2
+}

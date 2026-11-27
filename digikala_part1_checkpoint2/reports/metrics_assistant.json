@@ -1,0 +1,186 @@
+{
+  "evaluation": {
+    "seed": 42,
+    "test_fraction": 0.2,
+    "n_cases": 60,
+    "n_dev": 48,
+    "n_test": 12,
+    "llm_used": false,
+    "split": "stratified by intent; deterministic shuffle",
+    "note": "Gold slots are used only for scoring, never as system inputs."
+  },
+  "intent": {
+    "labels": [
+      "search",
+      "qa",
+      "compare",
+      "analytics"
+    ],
+    "precision": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "recall": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "f1": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "support": [
+      4,
+      4,
+      2,
+      2
+    ],
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "search": {
+    "n": 4,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "top1_exact": 1.0
+  },
+  "qa": {
+    "n": 4,
+    "product_resolution_exact": 1.0,
+    "citation_validity_all": 1.0,
+    "citation_validity_when_answered": 1.0,
+    "abstain_rate": 0.0
+  },
+  "slot": {
+    "n": 12,
+    "exact_match": 1.0,
+    "set_f1": 1.0
+  },
+  "grounded_answer": {
+    "labels": [
+      "not_acceptable",
+      "acceptable"
+    ],
+    "precision": [
+      0.0,
+      1.0
+    ],
+    "recall": [
+      0.0,
+      1.0
+    ],
+    "f1": [
+      0.0,
+      1.0
+    ],
+    "support": [
+      0,
+      8
+    ],
+    "positive_f1": 1.0,
+    "confusion_matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        8
+      ]
+    ]
+  },
+  "dev_case_ids": [
+    "analytics_1",
+    "analytics_2",
+    "analytics_3",
+    "analytics_4",
+    "analytics_5",
+    "analytics_6",
+    "analytics_7",
+    "analytics_9",
+    "compare_0",
+    "compare_1",
+    "compare_2",
+    "compare_3",
+    "compare_4",
+    "compare_5",
+    "compare_7",
+    "compare_8",
+    "qa_10517891",
+    "qa_1455154",
+    "qa_1459810",
+    "qa_1825312",
+    "qa_216650",
+    "qa_2607872",
+    "qa_2635622",
+    "qa_4189402",
+    "qa_4346400",
+    "qa_5006755",
+    "qa_6389436",
+    "qa_6995101",
+    "qa_7168550",
+    "qa_7639827",
+    "qa_8830422",
+    "qa_9826466",
+    "search_10209756",
+    "search_231751",
+    "search_2407426",
+    "search_2760741",
+    "search_3423518",
+    "search_3471331",
+    "search_3847130",
+    "search_4316452",
+    "search_5635666",
+    "search_6637128",
+    "search_6793661",
+    "search_7302233",
+    "search_7712546",
+    "search_7722275",
+    "search_7987063",
+    "search_8832572"
+  ],
+  "test_case_ids": [
+    "analytics_0",
+    "analytics_8",
+    "compare_6",
+    "compare_9",
+    "qa_1782059",
+    "qa_2661023",
+    "qa_4405632",
+    "qa_6901270",
+    "search_2971579",
+    "search_3367017",
+    "search_7606609",
+    "search_9909588"
+  ]
+}

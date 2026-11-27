@@ -1,0 +1,7 @@
+experiment,data,method,metric,value,notes
+assistant_functional,60 cases / 12 stratified test,SQL FTS + grounded tools,intent_macro_f1,1.0,small template-derived benchmark
+assistant_functional,60 cases / 12 stratified test,SQL FTS + grounded tools,search_recall_at_5,1.0,gold slots used only for scoring
+assistant_functional,60 cases / 12 stratified test,SQL FTS + grounded tools,grounded_answer_positive_f1,1.0,no LLM calls
+recommendation_baseline,199997 canonical comments / 38835 test,char_wb TF-IDF + balanced LinearSVC,macro_f1,0.6585829869,grouped by product; no aggregate features
+regression_suite,smoke + synthetic fixtures,unittest,tests_passed,70,mocked HTTP; dashboard browser checks passed
+live_llm_grounded_qa,product 10083379,openai/gpt-4o-mini + verified SQL evidence,verification_passed,true,3 paid calls total; cost 0.0005508 USD

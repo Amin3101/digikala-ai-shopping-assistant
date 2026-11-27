@@ -1,0 +1,16 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "paid_calls": 3,
+  "cached_calls": 1,
+  "prompt_tokens": 744,
+  "completion_tokens": 732,
+  "total_tokens": 1476,
+  "reserved_calls": 0,
+  "reserved_tokens": 0,
+  "cost_usd": 0.0005508000000000002,
+  "reserved_cost_usd": 0.0,
+  "remaining_budget_usd": 1.9994492,
+  "within_budget": true,
+  "stopped": false,
+  "stop_reason": null
+}

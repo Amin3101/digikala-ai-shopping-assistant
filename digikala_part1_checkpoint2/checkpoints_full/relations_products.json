@@ -1,0 +1,31 @@
+{
+ "have_products": true,
+ "have_comments": false,
+ "products": {
+  "rows": 1283496,
+  "distinct_id": 948352,
+  "duplicate_id_groups": 258718,
+  "extra_occurrences_after_first": 335144,
+  "groups_exact_identical_verified": 246933,
+  "groups_hash_equal_but_payload_differs": 0,
+  "groups_with_conflicting_content": 11785,
+  "max_group_size": 11,
+  "conflicting_groups_differing_columns": {
+   "title_fa": 6,
+   "Rate": 646,
+   "Rate_cnt": 3251,
+   "Category1": 0,
+   "Category2": 0,
+   "Brand": 2,
+   "Price": 8254,
+   "Seller": 4036,
+   "Is_Fake": 0,
+   "min_price_last_month": 1458,
+   "sub_category": 757
+  }
+ },
+ "orphans": null,
+ "orphans_note": "needs BOTH tables in the store; not computed",
+ "seconds": 5.9,
+ "products_note": "computed on the products store; SHA-256 matches the reference value"
+}

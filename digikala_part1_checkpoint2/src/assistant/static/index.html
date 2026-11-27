@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>دیجی‌دستیار | داشبورد فروشگاه</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="منوی اصلی">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">د</span>
+        <div>
+          <strong>دیجی‌دستیار</strong>
+          <small>پرسش‌وپاسخ داده‌محور</small>
+        </div>
+      </div>
+      <nav class="nav-list" role="tablist" aria-label="بخش‌های داشبورد">
+        <button class="nav-item active" id="tab-overview" data-view="overview" role="tab" aria-selected="true" aria-controls="view-overview">نمای کلی</button>
+        <button class="nav-item" id="tab-search" data-view="search" role="tab" aria-selected="false" aria-controls="view-search">جست‌وجوی محصول</button>
+        <button class="nav-item" id="tab-qa" data-view="qa" role="tab" aria-selected="false" aria-controls="view-qa">پرسش از کاربران</button>
+        <button class="nav-item" id="tab-compare" data-view="compare" role="tab" aria-selected="false" aria-controls="view-compare">مقایسه محصول</button>
+        <button class="nav-item" id="tab-analytics" data-view="analytics" role="tab" aria-selected="false" aria-controls="view-analytics">تحلیل دسته‌بندی</button>
+      </nav>
+      <div class="sidebar-note">
+        <span class="status-dot" aria-hidden="true"></span>
+        <div>
+          <strong>حالت قطعی و grounded</strong>
+          <p>جست‌وجو با SQLite/FTS؛ پاسخ‌ها با شواهد واقعی بررسی می‌شوند.</p>
+        </div>
+      </div>
+      <div class="sidebar-footer">
+        <span>بدون تماس خارجی</span>
+        <span>نسخه ۱.۰</span>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">دستیار خرید دیجی‌کالا</p>
+          <h1 id="page-title">نمای کلی سیستم</h1>
+        </div>
+        <div class="mode-badge"><span class="status-dot" aria-hidden="true"></span>SQL / FTS • بدون LLM</div>
+      </header>
+
+      <main id="main" class="main-content">
+        <section id="view-overview" class="view active" role="tabpanel" aria-labelledby="tab-overview">
+          <div class="hero">
+            <div>
+              <span class="hero-kicker">تصمیم خرید، با شاهد</span>
+              <h2>از میان محصولات و کامنت‌ها، پاسخ را پیدا کن.</h2>
+              <p>این داشبورد مستقیماً به پایگاه داده canonical پروژه وصل است. اعداد از SQL می‌آیند و هر پاسخ QA یا مقایسه، شناسه شواهد قابل بررسی دارد.</p>
+            </div>
+            <button class="button primary" type="button" data-go="search">شروع جست‌وجو</button>
+          </div>
+
+          <div id="overview-status" class="inline-status" role="status" aria-live="polite">در حال خواندن داده‌های پایگاه داده…</div>
+          <div id="overview-content" hidden>
+            <div class="metric-grid">
+              <article class="metric-card">
+                <span>محصولات canonical</span>
+                <strong id="overview-products">—</strong>
+                <small>پس از حذف رکوردهای تکراری</small>
+              </article>
+              <article class="metric-card accent">
+                <span>کامنت‌های canonical</span>
+                <strong id="overview-comments">—</strong>
+                <small>مبنای آمار و شواهد پاسخ‌ها</small>
+              </article>
+              <article class="metric-card">
+                <span>جنبه‌های استخراج‌شده</span>
+                <strong id="overview-aspects">—</strong>
+                <small>مزیت، ایراد و موضوع کامنت</small>
+              </article>
+              <article class="metric-card">
+                <span>دسته‌بندی‌ها</span>
+                <strong id="overview-categories">—</strong>
+                <small>آمار محصول و شکایت هر دسته</small>
+              </article>
+            </div>
+
+            <div class="two-columns">
+              <article class="panel">
+                <div class="panel-heading">
+                  <div><span class="section-index">۰۱</span><h3>کیفیت و پوشش داده</h3></div>
+                  <span id="quick-check-badge" class="badge neutral">—</span>
+                </div>
+                <div class="quality-row"><span>فهرست محصولات FTS</span><strong id="fts-products">—</strong></div>
+                <div class="quality-row"><span>فهرست کامنت‌های FTS</span><strong id="fts-comments">—</strong></div>
+                <div class="quality-row"><span>جدول کامنت‌های canonical</span><strong id="canonical-comments">—</strong></div>
+                <div class="quality-row"><span>پایگاه داده فعال</span><strong id="database-name" dir="ltr">—</strong></div>
+                <p id="report-match" class="muted"></p>
+              </article>
+
+              <article class="panel">
+                <div class="panel-heading">
+                  <div><span class="section-index">۰۲</span><h3>ارزیابی دستیار</h3></div>
+                  <span class="badge neutral">مجموعه تست کوچک</span>
+                </div>
+                <div class="score-row"><span>Macro-F1 تشخیص intent</span><strong id="score-intent">—</strong></div>
+                <div class="score-row"><span>Recall@5 جست‌وجو</span><strong id="score-recall">—</strong></div>
+                <div class="score-row"><span>F1 پاسخ grounded</span><strong id="score-grounded">—</strong></div>
+                <div class="score-row"><span>تعداد مورد تست</span><strong id="score-cases">—</strong></div>
+                <p id="evaluation-note" class="muted"></p>
+              </article>
+            </div>
+
+            <article class="panel budget-panel">
+              <div class="panel-heading">
+                <div><span class="section-index">۰۳</span><h3>کنترل هزینه LLM</h3></div>
+                <span id="budget-badge" class="badge success">در حد مجاز</span>
+              </div>
+              <div class="budget-grid">
+                <div><span>هزینه ثبت‌شده</span><strong id="budget-cost">—</strong></div>
+                <div><span>تماس‌های پرداختی</span><strong id="budget-calls">—</strong></div>
+                <div><span>توکن‌های مصرفی</span><strong id="budget-tokens">—</strong></div>
+                <div><span>تماس داشبورد</span><strong>۰</strong></div>
+              </div>
+              <p class="muted">سقف سخت پروژه ۲ دلار و آستانه توقف ۱٫۸ دلار است. داشبورد عمداً هیچ فراخوانی LLM انجام نمی‌دهد.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="view-search" class="view" role="tabpanel" aria-labelledby="tab-search" hidden>
+          <div class="section-intro"><span class="section-index">۰۱</span><div><h2>جست‌وجوی محصول</h2><p>عبارت فارسی، نام مدل یا کد محصول را وارد کن. رتبه‌بندی از FTS، Wilson و حجم کامنت استفاده می‌کند.</p></div></div>
+          <form id="search-form" class="panel form-panel">
+            <label for="search-query">عبارت جست‌وجو</label>
+            <div class="form-row">
+              <input id="search-query" name="query" type="search" maxlength="500" required placeholder="مثلاً کیف لوازم آرایش زنانه مدل N36" autocomplete="off">
+              <button class="button primary" type="submit">جست‌وجو</button>
+            </div>
+            <div class="examples"><span>نمونه:</span><button type="button" class="chip" data-example-query="کیف لوازم آرایش زنانه مدل N36">کیف N36</button><button type="button" class="chip" data-example-query="ابزار چندکاره سفری ریمی مدل RI5707">ابزار سفری RI5707</button></div>
+          </form>
+          <div id="search-status" class="inline-status" role="status" aria-live="polite"></div>
+          <div id="search-results" class="result-stack"></div>
+        </section>
+
+        <section id="view-qa" class="view" role="tabpanel" aria-labelledby="tab-qa" hidden>
+          <div class="section-intro"><span class="section-index">۰۲</span><div><h2>پرسش از کامنت‌های کاربران</h2><p>پاسخ فقط از شواهد canonical ساخته می‌شود؛ اگر شاهد کافی نباشد، سیستم صریحاً خودداری می‌کند.</p></div></div>
+          <form id="qa-form" class="panel form-panel">
+            <div class="form-grid">
+              <div><label for="qa-product">شناسه محصول <small>اختیاری</small></label><input id="qa-product" name="product_id" maxlength="128" dir="ltr" placeholder="مثلاً 10083379" autocomplete="off"></div>
+              <div class="span-two"><label for="qa-query">پرسش</label><textarea id="qa-query" name="query" maxlength="500" required placeholder="مثلاً کیف لوازم آرایش زنانه مدل N36 چه ایرادهایی دارد؟"></textarea></div>
+            </div>
+            <div class="form-actions"><button class="button primary" type="submit">دریافت پاسخ grounded</button><span class="muted">بدون مدل زبانی؛ فقط SQL/FTS و verifier</span></div>
+          </form>
+          <div id="qa-status" class="inline-status" role="status" aria-live="polite"></div>
+          <div id="qa-results"></div>
+        </section>
+
+        <section id="view-compare" class="view" role="tabpanel" aria-labelledby="tab-compare" hidden>
+          <div class="section-intro"><span class="section-index">۰۳</span><div><h2>مقایسه محصول</h2><p>قیمت، نرخ پیشنهاد، Wilson lower bound، نقاط قوت و ضعف هر محصول را کنار هم ببین.</p></div></div>
+          <form id="compare-form" class="panel form-panel">
+            <label for="compare-query">عبارت طبیعی مقایسه</label>
+            <textarea id="compare-query" name="query" maxlength="500" placeholder="مثلاً مقایسه کیف لوازم آرایش زنانه مدل N36 و BG01"></textarea>
+            <details class="manual-ids"><summary>یا شناسه محصولات را مستقیم وارد کن</summary><div class="form-grid"><div><label for="compare-id-1">محصول اول</label><input id="compare-id-1" dir="ltr" maxlength="128" autocomplete="off"></div><div><label for="compare-id-2">محصول دوم</label><input id="compare-id-2" dir="ltr" maxlength="128" autocomplete="off"></div></div></details>
+            <div class="form-actions"><button class="button primary" type="submit">مقایسه کن</button><span class="muted">حداکثر ۴ محصول متفاوت</span></div>
+          </form>
+          <div id="compare-status" class="inline-status" role="status" aria-live="polite"></div>
+          <div id="compare-results"></div>
+        </section>
+
+        <section id="view-analytics" class="view" role="tabpanel" aria-labelledby="tab-analytics" hidden>
+          <div class="section-intro"><span class="section-index">۰۴</span><div><h2>تحلیل دسته‌بندی برای مدیر</h2><p>شکایت‌ها و تعریف‌های پرتکرار، سهم برندها و شواهد قابل بررسی در سطح canonical.</p></div></div>
+          <form id="analytics-form" class="panel form-panel">
+            <div class="form-grid">
+              <div><label for="analytics-category">دسته‌بندی</label><select id="analytics-category" name="category"><option value="">در حال دریافت دسته‌ها…</option></select></div>
+              <div><label for="analytics-query">یا عبارت دسته <small>اختیاری</small></label><input id="analytics-query" name="query" maxlength="500" placeholder="مثلاً پرتکرارترین شکایت لوازم آرایش" autocomplete="off"></div>
+            </div>
+            <div class="form-actions"><button class="button primary" type="submit">نمایش تحلیل</button><span class="muted">آمار از cacheهای SQL پروژه</span></div>
+          </form>
+          <div id="analytics-status" class="inline-status" role="status" aria-live="polite"></div>
+          <div id="analytics-results"></div>
+        </section>
+      </main>
+
+      <footer class="footer"><span>Digikala Section 2 • Persian Shopping Assistant</span><span>داده‌ها فقط روی سرور محلی پردازش می‌شوند.</span></footer>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
