@@ -1,0 +1,102 @@
+{
+  "alpha_selected_on_validation": 3e-06,
+  "validation_macro_f1": 0.711167370997674,
+  "test_macro_f1": 0.7140543260556225,
+  "alpha_search_results": [
+    {
+      "alpha": 1e-06,
+      "validation_macro_f1": 0.7102645657176687
+    },
+    {
+      "alpha": 3e-06,
+      "validation_macro_f1": 0.711167370997674
+    }
+  ],
+  "split_counts": {
+    "train": {
+      "recommended": 3295445,
+      "not_recommended": 402941,
+      "no_idea": 478182,
+      "total": 4176568
+    },
+    "validation": {
+      "recommended": 401189,
+      "not_recommended": 50822,
+      "no_idea": 59338,
+      "total": 511349
+    },
+    "test": {
+      "recommended": 464072,
+      "not_recommended": 50737,
+      "no_idea": 56182,
+      "total": 570991
+    }
+  },
+  "validation_report": {
+    "recommended": {
+      "precision": 0.9395907088323789,
+      "recall": 0.9254964617673964,
+      "f1-score": 0.9324903310060777,
+      "support": 401189.0
+    },
+    "not_recommended": {
+      "precision": 0.7101410393990495,
+      "recall": 0.729172405651096,
+      "f1-score": 0.7195309011125566,
+      "support": 50822.0
+    },
+    "no_idea": {
+      "precision": 0.4639653717536019,
+      "recall": 0.500370757356163,
+      "f1-score": 0.48148088087438784,
+      "support": 59338.0
+    },
+    "accuracy": 0.8566517192758761,
+    "macro avg": {
+      "precision": 0.7045657066616768,
+      "recall": 0.7183465415915519,
+      "f1-score": 0.711167370997674,
+      "support": 511349.0
+    },
+    "weighted avg": {
+      "precision": 0.8615935926719462,
+      "recall": 0.8566517192758761,
+      "f1-score": 0.858988626890175,
+      "support": 511349.0
+    }
+  },
+  "test_report": {
+    "recommended": {
+      "precision": 0.9511300786892267,
+      "recall": 0.9379126514851144,
+      "f1-score": 0.9444751246345049,
+      "support": 464072.0
+    },
+    "not_recommended": {
+      "precision": 0.7097146817604251,
+      "recall": 0.7265703529968268,
+      "f1-score": 0.7180436116440557,
+      "support": 50737.0
+    },
+    "no_idea": {
+      "precision": 0.45917038387653436,
+      "recall": 0.502029119646862,
+      "f1-score": 0.4796442418883069,
+      "support": 56182.0
+    },
+    "accuracy": 0.8762449845969551,
+    "macro avg": {
+      "precision": 0.7066717147753954,
+      "recall": 0.7221707080429344,
+      "f1-score": 0.7140543260556225,
+      "support": 570991.0
+    },
+    "weighted avg": {
+      "precision": 0.8812726333565625,
+      "recall": 0.8762449845969551,
+      "f1-score": 0.8786184222888579,
+      "support": 570991.0
+    }
+  },
+  "model_file": "E:\\تمرین ها\\project3\\phase1_full_outputs\\final_incremental_linear_svm.joblib"
+}

@@ -1,0 +1,21 @@
+Project cleanup and evidence-judge update
+
+- Added an evidence-based LLM judge for Q&A responses.
+- The judge receives the user's question, generated answer, and retrieved review excerpts.
+- It reports overall score (1-5), groundedness (0-100%), relevance, completeness,
+  supported claims, unsupported claims, verdict, and feedback.
+- The judge uses the same selected provider as answer generation: local Ollama or QBC13 Cloud API.
+- Added automatic judge results to the Q&A interface and evaluation history.
+- Token usage and API cost include both answer generation and the judge call when usage data is available.
+- Added judge summary metrics to the evaluation dashboard.
+- Added database migrations so existing evaluation.db files gain the new judge columns automatically.
+- Added missing Streamlit and OpenAI SDK dependencies and ignored the local Streamlit secrets file.
+- Removed Python bytecode/cache folders and normalized Python source whitespace.
+- No Python or notebook code-comment lines were present in the uploaded version; existing application behavior
+  and model modules were retained, with only judge wrappers added to the local/cloud model modules.
+
+Validation
+- Python syntax compilation passed.
+- Focused tests: tests/test_llm_judge.py and tests/test_evaluation.py (4 passed).
+- The full test collection in this environment is blocked by an existing stale import in
+  tests/test_model_output_parsing.py and the environment's missing jdatetime dependency.

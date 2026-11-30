@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Data
+data/
+datasets/
+Data/
+processed/
+
+# Generated databases
+*.db
+*.duckdb
+
+# Local credentials
+.streamlit/secrets.toml
+part3/outputs/
+outputs/
+runs/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
